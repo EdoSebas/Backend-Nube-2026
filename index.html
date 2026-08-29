@@ -1,11 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VELOCITY - Precision in Motion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#121414",
+                        "outline-variant": "#444748",
+                        "surface-tint": "#c8c6c5",
+                        "on-surface-variant": "#c4c7c7",
+                        "surface-variant": "#343535",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "background": "#121414",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "tertiary": "#ffb3b1",
+                        "on-secondary-container": "#b5b5b5",
+                        "secondary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "surface-container-lowest": "#0d0e0f",
+                        "inverse-on-surface": "#303031",
+                        "secondary-container": "#454747",
+                        "surface-container-high": "#292a2a",
+                        "secondary": "#c6c6c6",
+                        "surface-container-low": "#1b1c1c",
+                        "on-error": "#690005",
+                        "surface-container": "#1f2020",
+                        "surface-bright": "#383939",
+                        "primary-fixed": "#e5e2e1",
+                        "outline": "#8e9192",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-dim": "#121414",
+                        "on-background": "#e3e2e2",
+                        "surface-container-highest": "#343535",
+                        "tertiary-container": "#3e0006",
+                        "primary-container": "#1a1a1a",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#5f5e5e",
+                        "on-surface": "#e3e2e2",
+                        "on-primary-fixed-variant": "#474746",
+                        "inverse-surface": "#e3e2e2",
+                        "on-tertiary-container": "#ef404c",
+                        "on-primary-container": "#848282",
+                        "primary": "#c8c6c5",
+                        "on-primary": "#313030",
+                        "on-tertiary-fixed": "#410007",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-tertiary": "#680011"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["80px", { "lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Metallic gradients for cards */
+        .card-bg-gradient {
+            background: linear-gradient(135deg, #222222 0%, #1c1c1c 100%);
+            border: 1px solid #333333;
+        }
+        
+        /* High contrast primary button */
+        .btn-primary {
+            background-color: #e63946;
+            color: #ffffff;
+            transition: background-color 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #ba2d38;
+        }
+    </style>
 </head>
-<body>
-    
-</body>
-</html>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline-variant sticky top-0 z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-surface tracking-tighter">
+                VELOCITY
+            </div>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold border-b-2 border-primary pb-1" href="#">Models</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors hover:text-primary transition-all duration-300" href="#">Innovation</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors hover:text-primary transition-all duration-300" href="#">Performance</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-colors hover:text-primary transition-all duration-300" href="#">Experience</a>
+</nav>
+<div class="hidden md:block">
+<button class="btn-primary font-label-md text-label-md uppercase px-8 py-3 tracking-widest">Build Yours</button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center z-0" data-alt="A hyper-realistic, 8k resolution image of a sleek, dark metallic grey modern sports car speeding through a minimalist, neon-lit tunnel. The lighting is moody and cinematic, emphasizing the sharp aerodynamic lines of the vehicle. The scene conveys intense speed and futuristic engineering, perfectly aligning with a premium, high-contrast dark-mode automotive brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhP-IjbauOiAzKRL-U6VfmRWE_OoF_T9nWcHWcTLskGgHW2MchmRDV6kC-yJC_4F1ZUu83YFNovmkCHVVeMe0OQKGQpKB7FwAqvQRoqiM4E4kD5sfxgk-eo9eDs6xFWfZn0NFcihB8hSm1lxnnkU3NgNlNby8Tn7m4d8fNPpCsD-aV7BV_VhfYpoa51098DFzMplkb1eeWhRA0LFhunG5dD9O41lBAYQBhY-izbxxdBpFTpmlggWG3')"></div>
+<!-- Overlay -->
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<div class="relative z-20 text-center px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 uppercase tracking-tighter">Precision in Motion</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Experience the apex of automotive engineering. Uncompromising performance meets unparalleled luxury.</p>
+<button class="btn-primary font-label-md text-label-md uppercase px-12 py-4 tracking-widest text-white shadow-lg">Build Yours</button>
+</div>
+</section>
+<!-- Model Catalog Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">THE VELOCITY LINEUP</h2>
+<div class="h-1 w-24 bg-[#e63946] mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Sedan Card -->
+<div class="card-bg-gradient rounded-lg overflow-hidden group">
+<div class="aspect-w-16 aspect-h-9 relative">
+<img class="w-full h-64 object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="A studio-lit, high-end photography shot of a dark silver luxury sedan against an absolute black background. The lighting highlights the elegant, sweeping curves and aggressive front grille. The mood is sophisticated and powerful, reflecting top-tier automotive luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1xel4fvVW5wLK0GlQ5e4iCy9YsJ96uXqlVENKz9HTi5mPCaV1A1tP37L3fhGO_MW5mDnBK1fjvsHTSjssvHbsNxlgU7_OAM6MSmtuVzQlvW4ynqsyb_k9tHSjFz8QAub7N1VVB3hnv2RisbZGp51Y9YcjQv6sUUDILsVE3V1RggZeLRs2_JrIHpOCzn5IFIZtSqd58OmkXSQzrW2e-m7jgwhxuBmWNYi3vv0aEX_Zp-MQCzDYbalE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h3 class="font-headline-md text-headline-md text-white mb-1">Apex S</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Luxury Sedan</p>
+</div>
+</div>
+<div class="p-6">
+<div class="flex gap-4 mb-6">
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">0-60 in 3.1s</div>
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">400 Mile Range</div>
+</div>
+<button class="w-full bg-transparent border-2 border-[#e5e5e5] text-[#e5e5e5] font-label-md text-label-md uppercase py-3 hover:bg-[#e5e5e5] hover:text-black transition-colors">Explore Apex S</button>
+</div>
+</div>
+<!-- SUV Card -->
+<div class="card-bg-gradient rounded-lg overflow-hidden group">
+<div class="aspect-w-16 aspect-h-9 relative">
+<img class="w-full h-64 object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="A dramatic studio shot of a massive, angular luxury SUV painted in matte black, positioned against a dark studio background. Dramatic overhead lighting catches the sharp creases of the hood and the prominent, glowing LED headlights. The image projects dominance, capability, and modern premium design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZgXFH7gHmJVeYepBb87gEYIZ3Mj5-pzkZw6v_t3ZHq9wyVdApYm5tZhw0siq5kWPRW-B5blKwYyguqF_mJ3HULDzxRkgSYLmqE4kV_uUbsiqih9wi7qs2SWIxF36cA_hffTsR8anS3ZyBLwBCgTQdIHxdrFGo_gdg11SBqA_OR4brj4pJQI7RxAkMuSKcw02b6-DyrUGRvPgb5oOTplnvrViMKb9WxNGTn650Q6HvrChh2HZ56sVi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h3 class="font-headline-md text-headline-md text-white mb-1">Summit X</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Performance SUV</p>
+</div>
+</div>
+<div class="p-6">
+<div class="flex gap-4 mb-6">
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">0-60 in 3.8s</div>
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">350 Mile Range</div>
+</div>
+<button class="w-full bg-transparent border-2 border-[#e5e5e5] text-[#e5e5e5] font-label-md text-label-md uppercase py-3 hover:bg-[#e5e5e5] hover:text-black transition-colors">Explore Summit X</button>
+</div>
+</div>
+<!-- Sports Car Card -->
+<div class="card-bg-gradient rounded-lg overflow-hidden group">
+<div class="aspect-w-16 aspect-h-9 relative">
+<img class="w-full h-64 object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="An aggressive, low-angle shot of a cutting-edge electric hypercar in deep crimson red, set in a stark, futuristic dark garage. Strong rim lighting accentuates the aerodynamic spoilers and massive wheels. The visual style is highly technical, fast, and intensely premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdR0J_hNjn1SX01ZO1Bbd9Wx02M-xaroO4RaEpvf5hrybHwhB7lD32x0bwZoSiFCaCTQAajCUcTaMQ9yvqoMhKrOzRKVmMta9LWyMJqbkAoRooUkthyTgrxBv1gRwLmu8auG81Nwn97KSMzGZwr18ObIkXBeePFo6ErA5IlrlnDDJeZH-g2sMVEbXRUnkKR79uQVGrtJw6ne0d_31QV2yvC20SNCnd8fF-Q9_uTOv06ZKxpIf_wcER"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h3 class="font-headline-md text-headline-md text-white mb-1">Phantom GTR</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Track Performance</p>
+</div>
+</div>
+<div class="p-6">
+<div class="flex gap-4 mb-6">
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">0-60 in 2.1s</div>
+<div class="bg-[#2a2a2a] px-3 py-1 rounded text-[#e5e5e5] font-label-sm text-label-sm">1020 HP</div>
+</div>
+<button class="w-full bg-transparent border-2 border-[#e5e5e5] text-[#e5e5e5] font-label-md text-label-md uppercase py-3 hover:bg-[#e5e5e5] hover:text-black transition-colors">Explore Phantom GTR</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section (Bento Grid Style) -->
+<section class="bg-surface-container-low py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter auto-rows-[300px]">
+<!-- Feature 1: Large Span -->
+<div class="lg:col-span-2 card-bg-gradient rounded-lg p-8 relative overflow-hidden flex flex-col justify-end">
+<div class="absolute inset-0 bg-cover bg-center opacity-30 z-0" data-alt="A close-up, highly detailed shot of a futuristic electric vehicle drivetrain glowing with soft blue electric energy against a dark, metallic background. The engineering looks precise, complex, and highly advanced, fitting a high-tech performance aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtXxWS8hb4GWMygJoqidfmrksHy2ydTdAGhJwA7mWhoEkcHDn5MrMkEBWvoQks8pKfRK-UIHcfoAB19r0KIdUnHcYjjfxda4LRTTig6JEulItUWFrrltGErziiNamz4wYweDUYieqKil80TXU4E2MfjJCLXAYtr23P1CA10c3uqevX8NcCLeE0L6PLMi37Q_6DOhYsQ4NIYJGZL63BCw2DJZ-vVcmbrHRSDurqV2pcaIZBDYLeHTH5')"></div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-[#e63946] text-4xl mb-4" data-icon="bolt">bolt</span>
+<h3 class="font-headline-md text-headline-md mb-2">Electric Performance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Our next-generation solid-state batteries deliver unprecedented power density, providing explosive acceleration and uncompromising range without the environmental impact.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="card-bg-gradient rounded-lg p-8 relative overflow-hidden flex flex-col justify-end">
+<div class="absolute inset-0 bg-cover bg-center opacity-20 z-0" data-alt="A sleek, minimalist digital dashboard of a car displaying an abstract representation of radar waves and sensor data on a dark screen. The graphics are sharp, modern, and high-contrast, representing advanced autonomous driving capabilities." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsgvrU6JP6BnN460hse-hZi5gai5Ys7mnD-iSFa393agCVqj5R4ZZNxXUIbuoJTsowExsY5yHB4oJr31uueralBfysvbvSt7vnQASn89NKE2AwFb-WdKd7s3fjvLsBjk6Yj3ar94ZPKPs4YogAc5jn6XwJj9gFP-xWsAHEVQ2YWqyQzml7Bc284rVGfRZzH30nZgge0SaipvAzhEWRR1p8BvFWCDUMLGqL7QOeqFuP2mQHUDXHZ2kf')"></div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-[#e63946] text-4xl mb-4" data-icon="memory">memory</span>
+<h3 class="font-headline-md text-headline-md mb-2 text-xl">Autonomous Drive</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Advanced neural networks processing millions of parameters per second ensure a safer, more relaxing journey.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="lg:col-span-3 card-bg-gradient rounded-lg p-8 relative overflow-hidden flex flex-col md:flex-row items-center gap-8">
+<div class="flex-1 z-10 relative">
+<span class="material-symbols-outlined text-[#e63946] text-4xl mb-4" data-icon="airline_seat_recline_extra">airline_seat_recline_extra</span>
+<h3 class="font-headline-md text-headline-md mb-2">Luxury Interior</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Crafted from sustainable, premium materials. The cabin is designed as a sanctuary, offering bespoke ergonomic seating, ambient lighting, and acoustic perfection.</p>
+</div>
+<div class="flex-1 w-full h-full min-h-[200px] rounded relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="An interior shot of a luxury car cabin featuring dark, perforated leather seats, brushed aluminum trim, and subtle ambient red lighting. The design is meticulously clean, spacious, and extremely premium, feeling like the cockpit of a modern spacecraft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlmENdxEuuM-ZYGeIqnL_x0zZEYucCnIYeUlM6d1X6151I5aWyF-nuACZ5dHChb-La7ndSs00KmWRy0i7L4RYrrusUg_JPT9kr7Va1s82vz_LWVenfanPXPcSDx7k7mGWYrrQk_1aH8aasbJ1bGZqoxUFPsKrqnWc0e2eUdfOZkXIJuwqNxOtLCnF_3DnbriqM3vDDWbAYotgOoCSkc0DOqLBC9x81hO-92tWpeAFA10R-Qcp5WfzS"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-lg w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-black text-on-surface mb-6 md:mb-0">
+                VELOCITY
+            </div>
+<nav class="flex flex-wrap justify-center gap-6 mb-6 md:mb-0">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Cookies</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Accessibility</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="font-label-sm text-label-sm text-on-surface-variant">
+                © 2024 VELOCITY AUTOMOTIVE GROUP. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>
